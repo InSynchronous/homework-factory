@@ -32,7 +32,7 @@ There are inbuilt pullups on the breakout board I selected.
 
 ## Files
 
-See `cad/master.step` for CAD files, `pcb/agility/` for KiCAD files, `firmware/` for perliminary firmware(to be finalized), `bom.csv` for a complete parts list, and `gerbers.zip` for gerbers.
+See `cad/master.step` for CAD files, `pcb/agility/` for KiCAD files, `firmware/` for perliminary firmware(to be finalized), `bom.csv` for a complete parts list, and `pcb/gerbers.zip` for gerbers.
 
 [Onshape Source](https://cad.onshape.com/documents/306030b663f8c8be9ca51f82/w/a87432463e312da90414c2af/e/9a0a54dbb7cb897ba0fc9cc6?renderMode=0&leftPanel=false&uiState=6b31d8ebadb92a26822f95da)
 
