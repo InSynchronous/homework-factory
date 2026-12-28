@@ -3,7 +3,7 @@ title: "Pen Plotter"
 github: "https://github.com/InSynchronous/homework-factory"
 description: "A simple pen plotter made to be as cheap as possible, featuring a custom PCB driver board and custom 3D-printed chassis."
 created_at: "2026-12-23"
-total_time: "11h"
+total_time: "12h"
 ---
 
 # December 23, 2026: Research
@@ -122,3 +122,18 @@ I need to add a PCB box because the fabrication submission guidelines ask for th
 Probably will add mounting holes to the PCB and also some more stuff.
 
 **Total time spent: 2h**
+
+# December 27, 2026 (entry 2): Finalization of everything
+<!-- fabricate:entry 8177 -->
+
+I did a bunch of stuff. I first began by finishing the CAD by designing a friction-fit mount (since real pens are all different from my measurements), that is slightly bigger than the actual pen, and I'll use tape to increase the thickness of each corner. 
+
+Then, I finalized a bom.csv file, made sure every part was on there, and then remembered I need to make a PCB standoff so it doesn't short out. I quickly designed one and added it into the STEP exports and 3D renderings.
+
+Wrote a quick readme up too, and then ran DRC on the PCB, fixed a few issues, specifically around the incorrect footprint when compared to the listing I used on Amazon, and then I was done for the day.
+
+I also added a wiring diagram. (and later updated the silkscreen to be more useful for this)
+
+![](https://fabricate.hackclub-assets.com/ef862ad2df973a42e99c1eacb059dd357a0a847967d63fd2e423abcac72e7eca/image-png/wiring.png)
+
+**Total time spent: 1h**
