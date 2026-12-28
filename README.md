@@ -69,7 +69,8 @@ The firmware is custom and is written on top of the [Arduino](https://www.arduin
 |---|---:|---|---:|---:|---|
 | Nema 17 Stepper Motor | 3 | [Amazon](https://www.amazon.com/STEPPERONLINE-Stepper-Bipolar-42x42x38mm-Connector/dp/B0B38GHRH8) | $8.6633 | $25.99 | 2 packs are an insane scam, like its 3 bucks more and provides a spare |
 | 5M GT2 Belt + 8x 20T Pulley | 1 | [Amazon](https://www.amazon.com/Zeelo-Timing-Pulley-Meters-Printer/dp/B07XG9JN5B/) | $13.99 | $13.99 | |
-| MGN9 300mm Linear Rail + MGN9H  | 3 | [Amazon](https://www.amazon.com/Linear-Carriage-Printer-Machine-H-Type/dp/B0B97DRS8S) | $13.99 | $41.97 | Linear rails are really precise and higher quality rails can really improve a machine's ability to be accurate. This is the cheapest unit rate on Amazon; everything else was a 2 pack. |
+| MGN9 300mm Linear Rail + MGN9H (2-pack) | 1 | [Amazon](https://www.amazon.com/gp/product/B0D54LGWHJ/) | $27.59 | $27.59 | |
+| MGN9 300mm Linear Rail + MGN9H  | 1 | [Amazon](https://www.amazon.com/Linear-Carriage-Printer-Machine-H-Type/dp/B0B97DRS8S) | $13.99 | $13.99 | Linear rails are really precise and higher quality rails can really improve a machine's ability to be accurate. This is the cheapest unit rate on Amazon; everything else was a 2 pack. |
 | M3 Screw Kit (cheapest that has what I need) | 1 | [Amazon](https://www.amazon.com/LuKaiSen-450Pcs-Phillips-Machine-Screws/dp/B0GR3SDWJC) | $5.97 | $5.97 | |
 | MG90 Servo | 1 | [Amazon](https://www.amazon.com/dp/B0BWJ4RKGV) | $8.88 | $8.88 | 2-pack is cheap + these servos die easily |
 | PWM 3-Pin extender 500mm | 1 | [Amazon](https://www.amazon.com/3-pin-Extension-Male-Female-Quadcopter-Aircraft/dp/B09MNLP1ZG) | $6.89 | $6.89 | A4 perimeter / 2 = 504. the cable won't go diagonal probably and will follow the rails as a guide |
@@ -83,7 +84,10 @@ The firmware is custom and is written on top of the [Arduino](https://www.arduin
 | GT2 20T Idler Pulley with Dual Bearings (10-pack) | 1 | [Amazon](https://www.amazon.com/dp/B07THTQQ4L) | $12.49 | $12.49 | |
 | JLCPCB PCB | 1 | [JLCPCB](https://jlcpcb.com/) | $2.00 | $2.00 | |
 | 3D Printed Parts (PLA filament) | 1 | N/A (3D printed in-house) | $0.00 | $0.00 | |
-| Shipping | | | | $3.12 | |
-| **Total** | | | | **$174.61** | |
+| Amazon Shipping | | | | $13.00 | |
+| Amazon Tax | | | | $11.61 | |
+| JLCPCB Shipping | | | | $3.12 | |
+| **Total** | | | | **$198.83** | |
 
 ![](images/jlcpcb.png)
+![](images/stepper.png)
