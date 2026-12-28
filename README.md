@@ -23,6 +23,10 @@ The name is totally satirical. Do your homework guys :DD
 
 ![A 3D rendering of my circuit board](images/3DRender.png)
 
+### Wiring
+
+![A wiring diagram for my pen plotter](images/wiring.png)
+
 ## Files
 
 See `cad/master.step` for CAD files, `pcb/agility/` for KiCAD files, `firmware/` for perliminary firmware(to be finalized), `bom.csv` for a complete parts list, and `gerbers.zip` for gerbers.
