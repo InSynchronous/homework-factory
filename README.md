@@ -1,6 +1,6 @@
 # homework-factory
 
-![A final render image of my pen plotter design](images/final_render.png]
+![A final render image of my pen plotter design](images/final_render.png)
 
 2-axis pen plotter using 3 linear rails in an H frame configuration and a belt-driven motion system.
 
