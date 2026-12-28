@@ -3,7 +3,7 @@ title: "Pen Plotter"
 github: "https://github.com/InSynchronous/homework-factory"
 description: "A simple pen plotter made to be as cheap as possible, featuring a custom PCB driver board and custom 3D-printed chassis."
 created_at: "2026-12-23"
-total_time: "1h 30m"
+total_time: "11h"
 ---
 
 # December 23, 2026: Research
@@ -57,3 +57,68 @@ I know a little bit about using belts since I'm on an FRC team. GT2 belts are th
 My only concern is how to ensure tensioning on the belt. Tbh, my idea is to add a little overlap and glue it. I don't want to design an overcomplicated moving idler or spring-locked tensioning system.
 
 **Total time spent: 1h 30m**
+
+# December 23, 2026 (entry 2): PCB Speedrun
+<!-- fabricate:entry 7589 -->
+
+Opened up KiCad and started working. I got all the components and followed guides online to ensure I wired everything up correctly. Once I was done with that, I set up a board profile, routed everything (2-Layer Board), and called it a day. 
+
+![](https://fabricate.hackclub-assets.com/a8947b73a420e132ff4db412c35a4a3499051a2aced04f167044eb49c18b38be/image-png/image.png)
+
+I'll get the README and BOM finalized soon...
+
+**Total time spent: 2h**
+
+# December 23, 2026 (entry 3): CAD Revision 1
+<!-- fabricate:entry 7598 -->
+
+I decided to go with linear rails after watching a bunch of YouTube videos. I, for some reason, started using Onshape like Blender and wasn't really using the parametric functions, resulting in a pretty ugly result
+
+![](https://fabricate.hackclub-assets.com/a61f507e345200e49a60c3d00f89fdb7ec8bcba8529d67dcc898d42380e75a2d/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/55b1334ef123bf1f36082a92de80786c5e1028e7509249d22edeb69edd4da3ad/image-png/image.png)
+
+
+The other issue is the reduced size of the build volume due to my tomfoolery during the design stage. Using my newly acquired knowledge of how rails work, though, I should be able to clean-room style CAD a new version much faster.
+
+**Total time spent: 2h**
+
+# December 25, 2026: CAD Revision 2
+<!-- fabricate:entry 7836 -->
+
+![](https://fabricate.hackclub-assets.com/df810741a5fc4a3550297318c6d9a5ba86f45e720be6812feea5fdfb54587f47/image-png/image.png)
+Redid the CAD and picked up a cool-looking belt design. Basically, the loop will be as normal, but in the middle they will link into the circular loops I designed.
+
+Super demotivated to work on the dreaded Y-axis now... Need to also add all the screws and stuff I added in.
+
+**Total time spent: 1h**
+
+# December 26, 2026: CAD Y-Axis
+<!-- fabricate:entry 7865 -->
+
+I finished the Y-axis almost. I realize now that this design will likely bend a lot unless I add another linear rail to form an H-frame. I was considering just leaving it hanging, but the bending load will be a lot.
+![](https://fabricate.hackclub-assets.com/5fb4047ea5c472b4a12212cadfd60196140c4a4cb7d6564f42328fb0e2d46695/image-png/image.png)
+
+Linear rails aren't cheap, though...
+
+**Total time spent: 1h 30m**
+
+# December 26, 2026 (entry 2): CAD Support Rail
+<!-- fabricate:entry 8025 -->
+
+![](https://fabricate.hackclub-assets.com/b3dfa25ee94904d9813e021cd3a26e7bd45c078b213f276083078928cb745e5e/image-png/image.png)
+
+I added a support rail for the Y-axis and fixed a bunch of issues and clipping errors throughout the CAD. All I need is an electronics box and the pen box now.
+
+**Total time spent: 1h**
+
+# December 27, 2026: CAD 99% completed
+<!-- fabricate:entry 8128 -->
+
+![](https://fabricate.hackclub-assets.com/63b5603bf742d3038b716794c528342b25552af7d4ac31b41cb3e8aaa39920d5/image-png/image.png)
+I added a pen carrier plate, designed the same tensioning setup that also grips the belt, and set up a servo mount. The servo mount has a custom servo horn that uses a friction-fit system to grip a pen. In real life, just sand the pen until it fits, and use layers of tape to get the friction right. I've done this for other things before, and it's quite reliable (can even hold a rocket motor).
+
+I need to add a PCB box because the fabrication submission guidelines ask for that. 
+
+Probably will add mounting holes to the PCB and also some more stuff.
+
+**Total time spent: 2h**
