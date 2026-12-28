@@ -1,0 +1,7 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"A1, A2, A3",Pololu_Breakout-16_15.2x20.3mm,3,Pololu_Breakout_A4988,
+"C1, C2, C3",CP_Radial_D6.3mm_P2.50mm,3,100u,
+J1,BarrelJack_Horizontal,1,Jack-DC,
+"J2, J3, J4, J5, J6",PinHeader_1x04_P2.54mm_Vertical,5,Conn_01x04_Pin,
+J7,PinHeader_1x03_P2.54mm_Vertical,1,Conn_01x03_Pin,
+U1,XIAO-ESP32C3-DIP,1,XIAO-ESP32-C3-DIP,
