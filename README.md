@@ -17,6 +17,9 @@ The name is totally satirical. Do your homework guys :DD
 
 ![A rendering of my schematic](images/sch.png)
 
+There are 6 ERC errors which are all negligible. My wiring is correct and follows what the internet suggests.
+There are inbuilt pullups on the breakout board I selected.
+
 ### Traces
 
 ![A rendering of my schematic](images/pcb.png)
@@ -81,6 +84,6 @@ The firmware is custom and is written on top of the [Arduino](https://www.arduin
 | JLCPCB PCB | 1 | [JLCPCB](https://jlcpcb.com/) | $2.00 | $2.00 | |
 | 3D Printed Parts (PLA filament) | 1 | N/A (3D printed in-house) | $0.00 | $0.00 | |
 | Shipping | | | | $3.12 | |
-| **Pretax Total** | | | | **$174.61** | |
+| **Total** | | | | **$174.61** | |
 
 ![](images/jlcpcb.png)
