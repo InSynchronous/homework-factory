@@ -530,7 +530,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "agility.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -665,7 +665,7 @@
         "uuid": "3590a2e5-cfdd-470e-ac74-f7f8ea9efa30"
       }
     ],
-    "used_designators": "A1-4,C1-3,J1-7,U1",
+    "used_designators": "A1-4,C1-3,H1-3,J1-7,U1",
     "variants": []
   },
   "sheets": [
