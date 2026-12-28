@@ -4,6 +4,11 @@
 
 2-axis pen plotter using 3 linear rails in an H frame configuration and a belt-driven motion system.
 
+## Why?
+
+I wanted to learn more about CNC machines and always dreamed about having a pen plotter to draw out cool vector graphics for me.
+The name is totally satirical. Do your homework guys :DD
+
 ## PCB
 
 ![A 3D rendering of my circuit board](images/3DRender2.png)
